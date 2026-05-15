@@ -1,0 +1,10 @@
+releases/
+*.bak
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+KAA_DB.lua

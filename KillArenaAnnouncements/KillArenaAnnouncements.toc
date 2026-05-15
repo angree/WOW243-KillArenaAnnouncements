@@ -1,0 +1,8 @@
+## Interface: 20400
+## Title: Kill Arena Announcements
+## Notes: Suppresses '1v1/2v2 arena match just ended' server-broadcast spam
+## Author: Grzegorz Korycki (Poczwarka)
+## Version: 1.0.0
+## SavedVariables: KAA_DB
+
+Core.lua
